@@ -1,0 +1,185 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>𝟐𝟒𝐤_𝐩𝐫𝐨</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: Arial, sans-serif;
+        }
+
+        body {
+            background: #080808;
+            color: white;
+        }
+
+        header {
+            padding: 25px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            background: #111;
+        }
+
+        header h2 {
+            color: #00e5ff;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin-left: 15px;
+        }
+
+        .hero {
+            min-height: 85vh;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+            padding: 20px;
+        }
+
+        .hero h1 {
+            font-size: 55px;
+            margin-bottom: 15px;
+        }
+
+        .hero span {
+            color: #00e5ff;
+        }
+
+        .hero p {
+            color: #aaa;
+            font-size: 18px;
+        }
+
+        .btn {
+            margin-top: 25px;
+            padding: 13px 25px;
+            background: #00e5ff;
+            color: black;
+            text-decoration: none;
+            border-radius: 25px;
+            font-weight: bold;
+        }
+
+        section {
+            padding: 70px 20px;
+            text-align: center;
+        }
+
+        section h2 {
+            font-size: 32px;
+            margin-bottom: 20px;
+            color: #00e5ff;
+        }
+
+        .projects {
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+            gap: 20px;
+        }
+
+        .card {
+            background: #171717;
+            padding: 30px;
+            border-radius: 15px;
+            width: 260px;
+            border: 1px solid #333;
+        }
+
+        .card h3 {
+            margin-bottom: 12px;
+        }
+
+        .card p {
+            color: #aaa;
+        }
+
+        footer {
+            background: #111;
+            padding: 25px;
+            text-align: center;
+            color: #888;
+        }
+
+        @media (max-width: 600px) {
+            header {
+                flex-direction: column;
+                gap: 15px;
+            }
+
+            .hero h1 {
+                font-size: 36px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <header>
+        <h2>𝟐𝟒𝐤_𝐩𝐫𝐨</h2>
+
+        <nav>
+            <a href="#home">Home</a>
+            <a href="#about">About</a>
+            <a href="#projects">Projects</a>
+        </nav>
+    </header>
+
+    <div class="hero" id="home">
+        <h1>HEY, I'M <span>𝟐𝟒𝐤_𝐩𝐫𝐨</span></h1>
+
+        <p>Welcome to my personal website.</p>
+
+        <a href="#about" class="btn">Explore My Website</a>
+    </div>
+
+    <section id="about">
+        <h2>About Me</h2>
+
+        <p>
+            I'm learning HTML and creating my own websites.
+            This is my personal space where I showcase my work.
+        </p>
+    </section>
+
+    <section id="projects">
+        <h2>My Projects</h2>
+
+        <div class="projects">
+
+            <div class="card">
+                <h3>Project 01</h3>
+                <p>My first HTML website.</p>
+            </div>
+
+            <div class="card">
+                <h3>Project 02</h3>
+                <p>More projects coming soon.</p>
+            </div>
+
+            <div class="card">
+                <h3>Project 03</h3>
+                <p>My future creations.</p>
+            </div>
+
+        </div>
+    </section>
+
+    <footer>
+        © 2026 𝟐𝟒𝐤_𝐩𝐫𝐨 | Made with HTML & CSS
+    </footer>
+
+</body>
+</html>
